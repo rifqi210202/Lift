@@ -1,0 +1,6 @@
+{
+  "name": "Studio Lift 3D & Ekspor GLB",
+  "description": "Visualisasi model lift 3D interaktif berdasarkan mockup dengan animasi pintu buka tutup, layar info lantai dinamis, tombol menyala saat ditekan, dan ekspor format .glb.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
